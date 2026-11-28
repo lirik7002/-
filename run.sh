@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
-set -e
-python3 -m src.main "$@"
+set -euo pipefail
+python -m src.assembler "$@"
